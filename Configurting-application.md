@@ -1,5 +1,5 @@
-# Introduction
-You can configure TiimeTableSite in "settings.json" file.
+# 👋 Introduction
+You can configure TimeTableSite in **"settings.json"** file.
 Here is the default configuration file:
 ```
 {
@@ -20,7 +20,7 @@ Here is the default configuration file:
 }
 ```
 
-# "Site" feature
+#  🌐 "Site" feature
 If you want to disable the website built into the application, change the **"enabled"** parameter to **"false"**.
 If you want to change website's port, change **"port" value** to port you want.
 ## How to use it?
@@ -32,7 +32,7 @@ If your port not equal 80, open this link: <server's ip>:port
 
 ## Customization
 If you want, you can change or create **.HTML files** as you want. Server also supports **.CSS files**, but it is recommended to insert into .HTML your CSS code.
-# "API" feature
+# ⚙️ "API" feature
 If you want to disable the API server built into the application, change the **"enabled"** parameter to **"false"**.
 If you want to change api server's port, change **"port" value** to port you want.
 ## How to use it?
@@ -53,4 +53,9 @@ get - getraw
 getday - getdayraw
 ```
 
-# "Remote uploader" feature
+# 📥 "Remote uploader" feature
+This function is responsible for the ability to upload a timetable to the site using the "Send" function in *[TimeTableConfigurator](https://github.com/Electronprod/TimeTableConfigurator)*.<br>
+If you want to disable this feature, change the **"enabled"** parameter to **"false"**.<br>
+if you want to use this function, then do not forget to change your login and password.
+## How to use it?
+Watch *[this](https://github.com/Electronprod/TimeTableConfigurator/wiki/Usage-guide#using-send-function)*.
