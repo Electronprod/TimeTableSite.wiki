@@ -6,5 +6,5 @@
 * "reload" - reload all resources
 * "exit" - exit the program
 
-# Logger
+# 💾 Logger
 Program creates console log in installation folder: "log.txt" file.
