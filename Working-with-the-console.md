@@ -1,4 +1,4 @@
-# Console commands
+#  ▶ Console commands
 * "help" - show help message
 * "debug" - toggle debug mode
 * "remoteuploader" - start RemoteUploader's thread (for advanced users)
