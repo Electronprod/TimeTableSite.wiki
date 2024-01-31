@@ -27,7 +27,7 @@ If you want to change website's port, change **"port" value** to port you want.
 Open this link in web browser: <server's ip> 
 <br>
 If your port not equal 80, open this link: <server's ip>:port
-## What does it look like?
+## How does it look like?
 <img width="948" alt="image" src="https://github.com/Electronprod/RemoteControl_Server/assets/80621922/f90f120b-6263-427b-9cdd-1b9f58695c17">
 
 ## Customization
