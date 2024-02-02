@@ -11,7 +11,7 @@
 5. Restart program.
 
 ## ⚖️ License
-**TimeTableSite** is distributed under the *[MIT](https://opensource.org/licenses/MIT)*.
+**TimeTableSite** is distributing under the *[MIT](https://opensource.org/licenses/MIT)*.
 
 Used **JSON.simple** library (Apache 2.0): *[CLICK](https://github.com/fangyidong/json-simple?tab=Apache-2.0-1-ov-file)*
 
